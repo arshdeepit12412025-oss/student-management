@@ -1,0 +1,14 @@
+target/
+*.class
+*.jar
+*.war
+*.log
+.DS_Store
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.classpath
+.project
+application-local.properties
